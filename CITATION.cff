@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this script or its method, please cite it as below."
+title: "quark-debloat"
+type: software
+authors:
+  - alias: "SanJerry007"
+version: "1.2.0"
+date-released: "2026-11-30"
+license: MIT
+repository-code: "https://github.com/SanJerry007/quark-debloat"
+url: "https://github.com/SanJerry007/quark-debloat"
+abstract: "Debloat Quark browser and Quark Netdisk 7.4 on Windows down to the core: updaters, context menu, floating ball, clipboard watching and the ads inside the netdisk window are blocked, reversibly, and kept blocked."
+keywords:
+  - quark
+  - debloat
+  - windows
+  - powershell
+references:
+  - type: software
+    title: "app-debloat"
+    authors:
+      - alias: "SanJerry007"
+    version: "1.8.1"
+    license: MIT
+    repository-code: "https://github.com/SanJerry007/app-debloat"
+    url: "https://github.com/SanJerry007/app-debloat"
+    abstract: "Debloat one rogue Windows app: map its launch chain, gates and self-repair, then durably block ads, AI add-ons, telemetry and updaters."

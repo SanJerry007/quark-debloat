@@ -1,0 +1,4 @@
+# Batch files keep CRLF byte for byte: cmd.exe can miss goto labels in an LF-only file, and a raw or
+# source-zip download must run as is. PowerShell scripts are checked out with CRLF.
+*.cmd -text
+*.ps1 text eol=crlf
