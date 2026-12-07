@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.2.1] - 2026-12-06
+
+- Split the README into English and Chinese guides. Both link to the verified download, document the results on Quark 7.4.9.1045 and compare the script with PopKiller and Win11Debloat. The PowerShell script and launchers are identical to 1.2.0.
+
 ## [1.2.0] - 2026-11-30
 
 One-click launchers, a version family and automatic re-pinning, plus attribution and concise docs. Tested on Quark and Quark Netdisk 7.4.9.1045; other 7.4 builds now keep most blocks running instead of being refused.
